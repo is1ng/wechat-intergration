@@ -1,10 +1,17 @@
 (function() {
+    // 加载样式文件
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '/scripts/extensions/wechat-integration/style.css';
+    document.head.appendChild(link);
+
     console.log('WeChat Integration: 插件脚本已执行');
     
     function init() {
         console.log('WeChat Integration: init() 被调用');
         const btn = document.createElement('button');
         btn.textContent = '📱 微信';
+        btn.className = 'wechat-btn';
         btn.style.position = 'fixed';
         btn.style.bottom = '80px';
         btn.style.right = '20px';

@@ -1,11 +1,14 @@
 {
-    "displayName": "WeChat Integration",
-    "name": "wechat-integration",
-    "description": "Connect SillyTavern to WeChat",
+    "display_name": "wechat-intergration",
+    "loading_order": 18,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "is1ng",
     "version": "1.0.0",
-    "author": "YourName",
-    "license": "MIT",
-    "extension": {
-        "entryPoint": "index.js"
+    "homePage": "https://github.com/is1ng/wechat-intergration",
+    "hooks": {
+        "activate": "init"
     }
 }
