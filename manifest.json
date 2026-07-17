@@ -1,0 +1,11 @@
+{
+    "displayName": "WeChat Integration",
+    "name": "wechat-integration",
+    "description": "Connect SillyTavern to WeChat",
+    "version": "1.0.0",
+    "author": "YourName",
+    "license": "MIT",
+    "extension": {
+        "entryPoint": "index.js"
+    }
+}
